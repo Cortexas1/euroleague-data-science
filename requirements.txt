@@ -1,0 +1,7 @@
+euroleague-api==0.1.1
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+matplotlib

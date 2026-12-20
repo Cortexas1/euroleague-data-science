@@ -1,0 +1,219 @@
+{
+  "games": 1797,
+  "observations": 70083,
+  "train_observations": 50232,
+  "test_observations": 19851,
+  "h6a": {
+    "games_with_a_half_time_leader": 1734,
+    "tied_at_half_time": 63,
+    "leader_won": 1277,
+    "rate": 0.7364475201845444,
+    "ci95": [
+      0.7152046529322079,
+      0.7566450254274307
+    ],
+    "p_value_vs_75pct": 0.9078451397465368,
+    "p_value_vs_50pct": 7.357343069642919e-90,
+    "by_lead": {
+      "1-3": {
+        "sum": 252,
+        "count": 442,
+        "rate": 0.5701,
+        "lo": 0.5236,
+        "hi": 0.6155
+      },
+      "4-6": {
+        "sum": 268,
+        "count": 386,
+        "rate": 0.6943,
+        "lo": 0.6466,
+        "hi": 0.7382
+      },
+      "7-10": {
+        "sum": 295,
+        "count": 390,
+        "rate": 0.7564,
+        "lo": 0.7114,
+        "hi": 0.7964
+      },
+      "11-15": {
+        "sum": 270,
+        "count": 313,
+        "rate": 0.8626,
+        "lo": 0.8201,
+        "hi": 0.8964
+      },
+      "16+": {
+        "sum": 192,
+        "count": 203,
+        "rate": 0.9458,
+        "lo": 0.9056,
+        "hi": 0.9695
+      }
+    },
+    "leader_win_rate_by_quarter": {
+      "Q1": {
+        "n": 1682,
+        "rate": 0.6521997621878716
+      },
+      "Q2": {
+        "n": 1734,
+        "rate": 0.7364475201845444
+      },
+      "Q3": {
+        "n": 1742,
+        "rate": 0.8094144661308841
+      }
+    }
+  },
+  "h6b_interaction_model": {
+    "coefficients": {
+      "const": 0.45642767024617975,
+      "lead": 0.28012569679220795,
+      "lead_x_r": -0.23639463581312942
+    },
+    "clustered_se": {
+      "const": 0.06281229795198018,
+      "lead": 0.012295257038851752,
+      "lead_x_r": 0.01821304434018549
+    },
+    "lead_x_r_z": -12.979413622331405,
+    "lead_x_r_p_one_sided": 8.005079175256601e-39
+  },
+  "lead_only_by_minute": {
+    "5": {
+      "lead_coef": 0.10831524695347632,
+      "lead_coef_times_sqrt_r": 0.10131963596592958
+    },
+    "10": {
+      "lead_coef": 0.11136302595113162,
+      "lead_coef_times_sqrt_r": 0.09644320951598567
+    },
+    "15": {
+      "lead_coef": 0.1246957481537232,
+      "lead_coef_times_sqrt_r": 0.09858064467612533
+    },
+    "20": {
+      "lead_coef": 0.1399828133890273,
+      "lead_coef_times_sqrt_r": 0.09898279659695225
+    },
+    "25": {
+      "lead_coef": 0.15715824461542877,
+      "lead_coef_times_sqrt_r": 0.09623937704482559
+    },
+    "30": {
+      "lead_coef": 0.20789610566661887,
+      "lead_coef_times_sqrt_r": 0.10394805283330943
+    },
+    "35": {
+      "lead_coef": 0.30630302016505345,
+      "lead_coef_times_sqrt_r": 0.10829447132831456
+    },
+    "38": {
+      "lead_coef": 0.47875127375863724,
+      "lead_coef_times_sqrt_r": 0.10705203924389246
+    },
+    "39": {
+      "lead_coef": 0.5998171163811338,
+      "lead_coef_times_sqrt_r": 0.09483941336593385
+    }
+  },
+  "stern_coefficients": {
+    "lead_over_sqrt_r": 0.10023268562426026,
+    "sqrt_r": 0.6080081885939319
+  },
+  "metrics": {
+    "Constant (home win rate)": {
+      "accuracy": 0.6168958742632613,
+      "log_loss": 0.6662132856048836,
+      "brier": 0.23663884219499043
+    },
+    "Lead only": {
+      "accuracy": 0.7455543801319833,
+      "log_loss": 0.49705580194717974,
+      "brier": 0.16643130790735702
+    },
+    "Lead + lead x time left": {
+      "accuracy": 0.7461588836834416,
+      "log_loss": 0.488168181248096,
+      "brier": 0.1642761270996164
+    },
+    "Stern form": {
+      "accuracy": 0.747116014306584,
+      "log_loss": 0.4839161994535451,
+      "brier": 0.16320392324435046
+    }
+  },
+  "time_term_test": {
+    "log_loss_gain_vs_lead_only": 0.013139602493634639,
+    "ci95": [
+      0.008783755233225632,
+      0.017662657450973573
+    ],
+    "bootstrap_samples_without_gain": 0,
+    "bootstrap_samples": 5000
+  },
+  "model_vs_actual": {
+    "model_sd_of_final_margin": 18.0958871144445,
+    "actual_sd_of_final_margin": 12.410274763040901,
+    "model_home_edge_points": 6.065967252171182,
+    "actual_mean_home_margin": 3.787423483583751
+  },
+  "accuracy_by_minute": {
+    "5": 0.6483300589390962,
+    "10": 0.6699410609037328,
+    "20": 0.7406679764243614,
+    "30": 0.8074656188605108,
+    "35": 0.862475442043222,
+    "39": 0.9351669941060904
+  },
+  "example_probabilities": {
+    "lead +0, 30 min left": 0.6286782207903154,
+    "lead +0, 20 min left": 0.6058561680780932,
+    "lead +0, 10 min left": 0.5754210579574401,
+    "lead +0, 5 min left": 0.5535348473346365,
+    "lead +0, 2 min left": 0.5339364345434954,
+    "lead +5, 30 min left": 0.7512414238096872,
+    "lead +5, 20 min left": 0.7574369880632434,
+    "lead +5, 10 min left": 0.7868985434723207,
+    "lead +5, 5 min left": 0.8365073936019165,
+    "lead +5, 2 min left": 0.9150740857211465,
+    "lead +8, 30 min left": 0.8103768070651692,
+    "lead +8, 20 min left": 0.8269165736861507,
+    "lead +8, 10 min left": 0.8707635799527496,
+    "lead +8, 5 min left": 0.9229393060804804,
+    "lead +8, 2 min left": 0.9763853105694811,
+    "lead +10, 30 min left": 0.8434252698205909,
+    "lead +10, 20 min left": 0.863825184502115,
+    "lead +10, 10 min left": 0.9095915410090917,
+    "lead +10, 5 min left": 0.9547813100906072,
+    "lead +10, 2 min left": 0.990228799927147,
+    "lead -5, 30 min left": 0.48696716697927245,
+    "lead -5, 20 min left": 0.43074176745007686,
+    "lead -5, 10 min left": 0.33218419794225845,
+    "lead -5, 5 min left": 0.23102351696191617,
+    "lead -5, 2 min left": 0.10858118532251132
+  },
+  "lead_needed_for_90pct": {
+    "30 min left": {
+      "home_team": 14.434873727428583,
+      "away_team": 23.533824605685357
+    },
+    "20 min left": {
+      "home_team": 12.467672559546303,
+      "away_team": 18.533639811717485
+    },
+    "10 min left": {
+      "home_team": 9.44412728865872,
+      "away_team": 12.477110914744312
+    },
+    "5 min left": {
+      "home_team": 6.9920821862945495,
+      "away_team": 8.508573999337344
+    },
+    "2 min left": {
+      "home_team": 4.598439514768895,
+      "away_team": 5.205036239986013
+    }
+  }
+}

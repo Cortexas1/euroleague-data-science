@@ -1,0 +1,279 @@
+{
+  "games_used": 1689,
+  "neutral_games_excluded": 108,
+  "home_wins": 1067,
+  "home_win_rate": 0.6317347542924807,
+  "ci95": [
+    0.6084567375400308,
+    0.6544148743107175
+  ],
+  "binomial_p_value": 8.290342023643524e-28,
+  "mean_home_margin": 3.8650088809946714,
+  "margin_t_p_value": 5.52780607932693e-36,
+  "margin_se": 0.3028198397716799,
+  "margin_se_clustered_by_team_season": 0.48885440982578365,
+  "all_games_rate_incl_neutral": 0.6293823038397329,
+  "regular_season_rate": 0.632895559724828,
+  "regular_season_games": 1599,
+  "playoff_rate": 0.6111111111111112,
+  "playoff_games": 90,
+  "strength_adjusted": {
+    "hca_points": 3.8289475309757783,
+    "hca_points_ci95": [
+      3.2765069644498253,
+      4.381388097501731
+    ],
+    "hca_logit": 0.6552029653180892,
+    "hca_logit_se": 0.058055456415127764,
+    "equal_teams_home_win_prob": 0.6581819793389181
+  },
+  "margin_trend_points_per_season": -0.20986221392025245,
+  "margin_trend_p_value": 0.03917809655611923,
+  "by_season": {
+    "2021": {
+      "sum": 193,
+      "count": 295,
+      "rate": 0.6542372881355932,
+      "lo": 0.5982928718597958,
+      "hi": 0.7062162727840556,
+      "p_value": 6.439877994653499e-08,
+      "mean_margin": 4.010169491525423
+    },
+    "2022": {
+      "sum": 203,
+      "count": 324,
+      "rate": 0.6265432098765432,
+      "lo": 0.5726769808003666,
+      "hi": 0.6774438092397016,
+      "p_value": 3.0513493029533845e-06,
+      "mean_margin": 4.459876543209877
+    },
+    "2023": {
+      "sum": 195,
+      "count": 306,
+      "rate": 0.6372549019607843,
+      "lo": 0.5819903823659829,
+      "hi": 0.6891158861273374,
+      "p_value": 9.058865000104923e-07,
+      "mean_margin": 3.7450980392156863
+    },
+    "2024": {
+      "sum": 191,
+      "count": 307,
+      "rate": 0.6221498371335505,
+      "lo": 0.5667184615390373,
+      "hi": 0.6745619848362228,
+      "p_value": 1.1021539357057103e-05,
+      "mean_margin": 3.7068403908794787
+    },
+    "2025": {
+      "sum": 233,
+      "count": 361,
+      "rate": 0.6454293628808865,
+      "lo": 0.5947856997484057,
+      "hi": 0.6930104287632554,
+      "p_value": 1.7797139838424444e-08,
+      "mean_margin": 3.673130193905817
+    },
+    "2026": {
+      "sum": 52,
+      "count": 96,
+      "rate": 0.5416666666666666,
+      "lo": 0.4423137449970821,
+      "hi": 0.6378131760458498,
+      "p_value": 0.23757602499328648,
+      "mean_margin": 3.0208333333333335
+    }
+  },
+  "by_team": {
+    "PRS": {
+      "away_rate": 0.4,
+      "home_rate": 0.488,
+      "away_n": 40,
+      "home_n": 43,
+      "advantage": 0.088
+    },
+    "ASV": {
+      "away_rate": 0.209,
+      "home_rate": 0.366,
+      "away_n": 86,
+      "home_n": 93,
+      "advantage": 0.156
+    },
+    "BER": {
+      "away_rate": 0.167,
+      "home_rate": 0.338,
+      "away_n": 66,
+      "home_n": 68,
+      "advantage": 0.172
+    },
+    "PAM": {
+      "away_rate": 0.431,
+      "home_rate": 0.629,
+      "away_n": 58,
+      "home_n": 62,
+      "advantage": 0.198
+    },
+    "VIR": {
+      "away_rate": 0.292,
+      "home_rate": 0.493,
+      "away_n": 72,
+      "home_n": 75,
+      "advantage": 0.202
+    },
+    "MCO": {
+      "away_rate": 0.495,
+      "home_rate": 0.7,
+      "away_n": 93,
+      "home_n": 100,
+      "advantage": 0.205
+    },
+    "ZAL": {
+      "away_rate": 0.34,
+      "home_rate": 0.585,
+      "away_n": 94,
+      "home_n": 94,
+      "advantage": 0.245
+    },
+    "BAR": {
+      "away_rate": 0.5,
+      "home_rate": 0.748,
+      "away_n": 94,
+      "home_n": 103,
+      "advantage": 0.248
+    },
+    "OLY": {
+      "away_rate": 0.545,
+      "home_rate": 0.802,
+      "away_n": 99,
+      "home_n": 101,
+      "advantage": 0.257
+    },
+    "RED": {
+      "away_rate": 0.341,
+      "home_rate": 0.598,
+      "away_n": 91,
+      "home_n": 92,
+      "advantage": 0.257
+    },
+    "MIL": {
+      "away_rate": 0.333,
+      "home_rate": 0.591,
+      "away_n": 90,
+      "home_n": 93,
+      "advantage": 0.258
+    },
+    "PAR": {
+      "away_rate": 0.351,
+      "home_rate": 0.623,
+      "away_n": 77,
+      "home_n": 77,
+      "advantage": 0.273
+    },
+    "PAN": {
+      "away_rate": 0.382,
+      "home_rate": 0.66,
+      "away_n": 89,
+      "home_n": 103,
+      "advantage": 0.278
+    },
+    "IST": {
+      "away_rate": 0.33,
+      "home_rate": 0.634,
+      "away_n": 91,
+      "home_n": 93,
+      "advantage": 0.305
+    },
+    "MAD": {
+      "away_rate": 0.511,
+      "home_rate": 0.819,
+      "away_n": 92,
+      "home_n": 105,
+      "advantage": 0.308
+    },
+    "MUN": {
+      "away_rate": 0.274,
+      "home_rate": 0.582,
+      "away_n": 95,
+      "home_n": 91,
+      "advantage": 0.309
+    },
+    "ULK": {
+      "away_rate": 0.438,
+      "home_rate": 0.747,
+      "away_n": 96,
+      "home_n": 95,
+      "advantage": 0.31
+    },
+    "BAS": {
+      "away_rate": 0.202,
+      "home_rate": 0.624,
+      "away_n": 89,
+      "home_n": 93,
+      "advantage": 0.421
+    },
+    "TEL": {
+      "away_rate": 0.301,
+      "home_rate": 0.837,
+      "away_n": 93,
+      "home_n": 43,
+      "advantage": 0.536
+    }
+  },
+  "teams_with_positive_advantage": 19,
+  "teams_in_chart": 19,
+  "by_team_fewer_than_min_games": {
+    "BES": {
+      "away_rate": 0.667,
+      "home_rate": 0.2,
+      "away_n": 3,
+      "home_n": 5,
+      "advantage": -0.467
+    },
+    "DYR": {
+      "away_rate": 0.583,
+      "home_rate": 0.636,
+      "away_n": 12,
+      "home_n": 11,
+      "advantage": 0.053
+    },
+    "HTA": {
+      "away_rate": 0.429,
+      "home_rate": 0.5,
+      "away_n": 21,
+      "home_n": 6,
+      "advantage": 0.071
+    },
+    "CSK": {
+      "away_rate": 0.5,
+      "home_rate": 0.667,
+      "away_n": 12,
+      "home_n": 12,
+      "advantage": 0.167
+    },
+    "UNK": {
+      "away_rate": 0.417,
+      "home_rate": 0.615,
+      "away_n": 12,
+      "home_n": 13,
+      "advantage": 0.199
+    },
+    "DUB": {
+      "away_rate": 0.417,
+      "home_rate": 0.778,
+      "away_n": 24,
+      "home_n": 18,
+      "advantage": 0.361
+    }
+  },
+  "israeli_clubs_home_games_abroad": {
+    "HTA": {
+      "rate": 0.714,
+      "n": 21
+    },
+    "TEL": {
+      "rate": 0.556,
+      "n": 54
+    }
+  }
+}

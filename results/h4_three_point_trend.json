@@ -1,0 +1,190 @@
+{
+  "by_season": {
+    "2021": {
+      "fg3a": 14460,
+      "fga": 36198,
+      "fg3m": 5153,
+      "share": 0.3995,
+      "lo": 0.3944,
+      "hi": 0.4045,
+      "fg3_pct": 0.3564,
+      "fg3a_per_team_game": 24.1806
+    },
+    "2022": {
+      "fg3a": 16441,
+      "fga": 39939,
+      "fg3m": 5944,
+      "share": 0.4117,
+      "lo": 0.4068,
+      "hi": 0.4165,
+      "fg3_pct": 0.3615,
+      "fg3a_per_team_game": 25.0625
+    },
+    "2023": {
+      "fg3a": 16780,
+      "fga": 41331,
+      "fg3m": 6129,
+      "share": 0.406,
+      "lo": 0.4013,
+      "hi": 0.4107,
+      "fg3_pct": 0.3653,
+      "fg3a_per_team_game": 25.3474
+    },
+    "2024": {
+      "fg3a": 17145,
+      "fga": 41533,
+      "fg3m": 6203,
+      "share": 0.4128,
+      "lo": 0.4081,
+      "hi": 0.4175,
+      "fg3_pct": 0.3618,
+      "fg3a_per_team_game": 25.9773
+    },
+    "2025": {
+      "fg3a": 21404,
+      "fga": 51752,
+      "fg3m": 7683,
+      "share": 0.4136,
+      "lo": 0.4094,
+      "hi": 0.4178,
+      "fg3_pct": 0.359,
+      "fg3a_per_team_game": 26.6219
+    },
+    "2026": {
+      "fg3a": 5811,
+      "fga": 14080,
+      "fg3m": 2069,
+      "share": 0.4127,
+      "lo": 0.4046,
+      "hi": 0.4209,
+      "fg3_pct": 0.356,
+      "fg3a_per_team_game": 27.1542
+    }
+  },
+  "trend_tests": {
+    "all_seasons": {
+      "seasons": 6,
+      "slope_pp_per_season": 0.22524676299749716,
+      "se_pp": 0.09755723905530418,
+      "p_value_one_sided": 0.04106719607548111,
+      "p_value_permutation": 0.041666666666666664,
+      "p_value_permutation_decrease": 0.9597222222222223
+    },
+    "full_seasons_only_2021_2025": {
+      "seasons": 5,
+      "slope_pp_per_season": 0.293880990562162,
+      "se_pp": 0.13617436223875365,
+      "p_value_one_sided": 0.05989362681173961,
+      "p_value_permutation": 0.058333333333333334,
+      "p_value_permutation_decrease": 0.95
+    },
+    "first_11_rounds_of_each_season": {
+      "seasons": 6,
+      "slope_pp_per_season": 0.3151778622679101,
+      "se_pp": 0.11901347904560707,
+      "p_value_one_sided": 0.02854290771256453,
+      "p_value_permutation": 0.02361111111111111,
+      "p_value_permutation_decrease": 0.9777777777777777
+    },
+    "excluding_first_season_2022_2026": {
+      "seasons": 5,
+      "slope_pp_per_season": 0.09717815312197065,
+      "se_pp": 0.0972138141108559,
+      "p_value_one_sided": 0.19557696497792446,
+      "p_value_permutation": 0.23333333333333334,
+      "p_value_permutation_decrease": 0.775
+    }
+  },
+  "team_game_regression_for_comparison": {
+    "n_team_games": 3594,
+    "slope_pp_per_season": 0.24618369948511626,
+    "p_value_one_sided": 0.0011948420905008984
+  },
+  "year_on_year_change_pp": {
+    "2022": 1.22,
+    "2023": -0.57,
+    "2024": 0.68,
+    "2025": 0.08,
+    "2026": -0.09
+  },
+  "seasons_with_increase": 3,
+  "season_changes": 5,
+  "zone_share_by_season": {
+    "2021": {
+      "mid-range (4 m to the line)": 0.1119,
+      "rim (<2 m)": 0.3158,
+      "short two (2-4 m)": 0.1728,
+      "three": 0.3995
+    },
+    "2022": {
+      "mid-range (4 m to the line)": 0.0884,
+      "rim (<2 m)": 0.3391,
+      "short two (2-4 m)": 0.1608,
+      "three": 0.4117
+    },
+    "2023": {
+      "mid-range (4 m to the line)": 0.0914,
+      "rim (<2 m)": 0.3464,
+      "short two (2-4 m)": 0.1562,
+      "three": 0.406
+    },
+    "2024": {
+      "mid-range (4 m to the line)": 0.0897,
+      "rim (<2 m)": 0.3326,
+      "short two (2-4 m)": 0.1649,
+      "three": 0.4128
+    },
+    "2025": {
+      "mid-range (4 m to the line)": 0.0825,
+      "rim (<2 m)": 0.3446,
+      "short two (2-4 m)": 0.1593,
+      "three": 0.4136
+    },
+    "2026": {
+      "mid-range (4 m to the line)": 0.0857,
+      "rim (<2 m)": 0.3477,
+      "short two (2-4 m)": 0.1539,
+      "three": 0.4127
+    }
+  },
+  "points_per_shot_by_zone": {
+    "mid-range (4 m to the line)": 0.7893201050481471,
+    "rim (<2 m)": 1.3181776224698358,
+    "short two (2-4 m)": 0.8106058524522599,
+    "three": 1.0815071544203128
+  },
+  "zone_trends": {
+    "mid-range (4 m to the line)": {
+      "seasons": 6,
+      "slope_pp_per_season": -0.43008985624950574,
+      "se_pp": 0.1770614515690463,
+      "p_value_one_sided": 0.9639722949747913,
+      "p_value_permutation": 0.9819444444444444,
+      "p_value_permutation_decrease": 0.019444444444444445
+    },
+    "rim (<2 m)": {
+      "seasons": 6,
+      "slope_pp_per_season": 0.4631788074845584,
+      "se_pp": 0.22532057513290038,
+      "p_value_one_sided": 0.05449492622351581,
+      "p_value_permutation": 0.04861111111111111,
+      "p_value_permutation_decrease": 0.9527777777777777
+    },
+    "short two (2-4 m)": {
+      "seasons": 6,
+      "slope_pp_per_season": -0.2583357142325496,
+      "se_pp": 0.12747434344353287,
+      "p_value_one_sided": 0.9436741861604027,
+      "p_value_permutation": 0.9486111111111111,
+      "p_value_permutation_decrease": 0.05277777777777778
+    },
+    "three": {
+      "seasons": 6,
+      "slope_pp_per_season": 0.22524676299749716,
+      "se_pp": 0.09755723905530418,
+      "p_value_one_sided": 0.04106719607548111,
+      "p_value_permutation": 0.041666666666666664,
+      "p_value_permutation_decrease": 0.9597222222222223
+    }
+  }
+}

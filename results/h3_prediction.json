@@ -1,0 +1,127 @@
+{
+  "train_games": 1272,
+  "test_games": 506,
+  "train_home_win_rate": 0.6360062893081762,
+  "test_home_win_rate": 0.616600790513834,
+  "elo_k": 25,
+  "elo_home_advantage": 100,
+  "settings_chosen_on_2024": {
+    "logistic_C": 0.01,
+    "boosting_trees": 300,
+    "boosting_depth": 1
+  },
+  "metrics": {
+    "Baseline: home team always wins": {
+      "accuracy": 0.616600790513834,
+      "log_loss": 0.6665111379416113,
+      "brier": 0.23678082903500622,
+      "auc": 0.5,
+      "accuracy_ci95": [
+        0.575098814229249,
+        0.658102766798419
+      ],
+      "log_loss_2025": 0.6553548973452785,
+      "log_loss_2026": 0.7081124463335441
+    },
+    "Elo only": {
+      "accuracy": 0.6442687747035574,
+      "log_loss": 0.6364655739090872,
+      "brier": 0.2235620051240513,
+      "auc": 0.6386300555114988,
+      "accuracy_ci95": [
+        0.6027667984189723,
+        0.6857707509881423
+      ],
+      "log_loss_2025": 0.6323081821763784,
+      "log_loss_2026": 0.6519683711179731,
+      "accuracy_gain_vs_baseline": 0.027667984189723382,
+      "accuracy_gain_ci95": [
+        -0.005928853754940788,
+        0.06324110671936756
+      ],
+      "mcnemar_p_value_one_sided": 0.07782823185699853,
+      "discordant_model_right_baseline_right": [
+        49,
+        35
+      ],
+      "log_loss_improvement": 0.030045564032524192,
+      "log_loss_improvement_ci95": [
+        0.008023260905959735,
+        0.05307587649922802
+      ],
+      "log_loss_improvement_bootstrap_p": 0.003,
+      "log_loss_improvement_paired_t_p": 0.004402402172999796
+    },
+    "Logistic regression (Elo + form)": {
+      "accuracy": 0.6304347826086957,
+      "log_loss": 0.6420467025925336,
+      "brier": 0.22616912142507542,
+      "auc": 0.6301876817340735,
+      "accuracy_ci95": [
+        0.5869565217391305,
+        0.6719367588932806
+      ],
+      "log_loss_2025": 0.6364397671049841,
+      "log_loss_2026": 0.6629548078218076,
+      "accuracy_gain_vs_baseline": 0.013833992094861691,
+      "accuracy_gain_ci95": [
+        -0.01976284584980237,
+        0.04743083003952564
+      ],
+      "mcnemar_p_value_one_sided": 0.2499484384301635,
+      "discordant_model_right_baseline_right": [
+        43,
+        36
+      ],
+      "log_loss_improvement": 0.02446443534907767,
+      "log_loss_improvement_ci95": [
+        0.00128420814811972,
+        0.047147878341461405
+      ],
+      "log_loss_improvement_bootstrap_p": 0.0174,
+      "log_loss_improvement_paired_t_p": 0.018429857016570687
+    },
+    "Gradient boosting (Elo + form)": {
+      "accuracy": 0.6284584980237155,
+      "log_loss": 0.6421027652671688,
+      "brier": 0.22608694934305865,
+      "auc": 0.6285355537932857,
+      "accuracy_ci95": [
+        0.5869565217391305,
+        0.6699604743083004
+      ],
+      "log_loss_2025": 0.6350251419937247,
+      "log_loss_2026": 0.6684950240158061,
+      "accuracy_gain_vs_baseline": 0.011857707509881465,
+      "accuracy_gain_ci95": [
+        -0.025691699604743046,
+        0.04940711462450598
+      ],
+      "mcnemar_p_value_one_sided": 0.3031479688469829,
+      "discordant_model_right_baseline_right": [
+        50,
+        44
+      ],
+      "log_loss_improvement": 0.02440837267444251,
+      "log_loss_improvement_ci95": [
+        -0.001518478078016797,
+        0.04984943281699461
+      ],
+      "log_loss_improvement_bootstrap_p": 0.031,
+      "log_loss_improvement_paired_t_p": 0.032323065055078495
+    }
+  },
+  "logistic_standardised_coefficients": {
+    "elo_diff": 0.2604842853008448,
+    "diff_ft_rate": 0.14850243054954568,
+    "diff_net_rating": 0.146481210047466,
+    "diff_orb_pct": 0.13392671506327428,
+    "diff_efg": 0.1299997730573042,
+    "diff_tov_pct": -0.07554080676622531,
+    "diff_opp_orb_pct": -0.04767422896465225,
+    "home_court": -0.0363160854852617,
+    "diff_opp_efg": -0.010402050333147457,
+    "diff_opp_tov_pct": 0.006093202366917016,
+    "diff_opp_ft_rate": -0.005615589348699789
+  }
+}
